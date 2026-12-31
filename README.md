@@ -234,7 +234,7 @@ Right click the **Crown of Hell** and wear it. The mobs of the Nether now serve 
 
 ---
 
-## ⌨️ Commands
+## 📜 Commands
 
 `/graveyard` works for everyone. The rest need operator rights (cheats on).
 
