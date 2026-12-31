@@ -23,7 +23,7 @@
 
 ---
 
-## ⬇️ Install
+## 📥 Install
 
 > [!IMPORTANT]
 > **Liber Ritus runs only on NeoForge.** It will not load on Forge or Fabric.
